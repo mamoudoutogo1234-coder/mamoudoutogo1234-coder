@@ -1,92 +1,112 @@
 <div align="center">
 
-<a href="https://github.com/mamoudoutogo1234-coder">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=420&color=0:0F172A,50:312E81,100:06B6D4&text=MAMOUDOU%20TOGO&fontColor=FFFFFF&fontSize=46&fontAlignY=42&desc=Software%20Developer%20%7C%20Freelancer%20%7C%20Embedded%20Systems&descAlignY=63&descSize=16&animation=fadeIn" alt="Mamoudou Togo - Software Developer">
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F172A,50:312E81,100:06B6D4&text=Mamoudou%20TOGO&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=CEO%20%40%20NextDev%20%E2%80%A2%20Software%20%26%20Embedded%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" alt="Mamoudou TOGO - CEO NextDev" width="100%">
 
-<a href="https://github.com/mamoudoutogo1234-coder">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=06B6D4&center=true&vCenter=true&width=700&lines=Web+%7C+Mobile+%7C+Embedded+Systems;Laravel+%7C+Flutter+%7C+JavaScript+%7C+PostgreSQL;Turning+ideas+into+reliable+digital+solutions" alt="Typing introduction">
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=06B6D4&center=true&vCenter=true&width=760&lines=Je+construis+des+logiciels+pour+l'Afrique+%F0%9F%8C%8D;Offline+First+%E2%80%A2+Simple+%E2%80%A2+Fiable;Laravel+%E2%80%A2+Flutter+%E2%80%A2+PostgreSQL+%E2%80%A2+Arduino;Votre+vision%2C+notre+technologie." alt="Typing intro">
 
 <p>
-  <a href="https://github.com/mamoudoutogo1234-coder">
-    <img src="https://img.shields.io/badge/GitHub-mamoudoutogo1234--coder-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="mailto:mamoudoutogo1234@gmail.com">
-    <img src="https://img.shields.io/badge/Me_contacter-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Me contacter par email">
-  </a>
+  <img src="https://img.shields.io/badge/%F0%9F%93%8D-Bamako%2C%20Mali-0F172A?style=flat-square" alt="Bamako, Mali">
+  <img src="https://img.shields.io/badge/Fondateur-NextDev-312E81?style=flat-square" alt="Fondateur NextDev">
+  <img src="https://img.shields.io/badge/Disponible-Missions%20%26%20partenariats-22C55E?style=flat-square" alt="Disponible">
+</p>
+
+<p>
+  <a href="mailto:mamoudoutogo1234@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://wa.me/22379873431"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="https://tryhackme.com/p/ScorpionMT"><img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"></a>
+  <a href="https://github.com/mamoudoutogo1234-coder?tab=repositories"><img src="https://img.shields.io/badge/Projets-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projets"></a>
 </p>
 
 </div>
 
 ---
 
-## 👨‍💻 À propos de moi
+### 👋 Bonjour, je suis Mamoudou
 
-Je suis **développeur logiciel et freelancer**. Je conçois des applications web, mobiles et des systèmes embarqués pour transformer des idées en solutions concrètes, fiables et utiles.
+**Fondateur et CEO de NextDev**, je conçois des logiciels de gestion pensés pour le terrain africain : ils fonctionnent **sans connexion Internet**, restent simples à utiliser et résolvent de vrais problèmes pour les écoles et les commerces.
 
-- 💻 Développement d'applications web et mobiles
-- ⚙️ Conception de systèmes embarqués
-- 🤝 Développement sur mesure pour particuliers et entreprises
-- 🧠 Résolution de problèmes et amélioration continue
-- 📩 Disponible pour des missions freelance et des collaborations
-
-## 🧰 Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=laravel,flutter,html,css,js,postgres,git,arduino&perline=8" alt="Laravel, Flutter, HTML, CSS, JavaScript, PostgreSQL, Git and Arduino">
-
-</div>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript">
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-
-</div>
-
-## 🌐 Mon univers de création
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><strong>🌐 WEB</strong><br><sub>Laravel · HTML · CSS · JavaScript</sub></td>
-    <td align="center" width="25%"><strong>📱 MOBILE</strong><br><sub>Applications multiplateformes avec Flutter</sub></td>
-    <td align="center" width="25%"><strong>⚙️ EMBARQUÉ</strong><br><sub>Logiciel · électronique · intégration</sub></td>
-    <td align="center" width="25%"><strong>🤝 FREELANCE</strong><br><sub>Solutions sur mesure et maintenance</sub></td>
-  </tr>
-</table>
-
-## 🌟 Projets sélectionnés
-
-- 🛒 [**NextShop**](https://github.com/mamoudoutogo1234-coder/NextDEV-App/releases#release-NextShop_Publish) — Logiciel de Gestion Boutique  et Grandes surface & application de surveillance Connectée.
-- 🎓 [**NextSchool**](https://github.com/mamoudoutogo1234-coder/NextDEV-App/releases/tag/NextSchool_Publish) — Solution logicielle dédiée au secteur de l'éducation.
-- 
-- 📂 [**Tous mes projets**](https://github.com/mamoudoutogo1234-coder?tab=repositories) — Découvrez l'ensemble de mes réalisations.
-
-## 📌 Liens utiles
-
-- [GitHub](https://github.com/mamoudoutogo1234-coder)
-- [Mes repositories](https://github.com/mamoudoutogo1234-coder?tab=repositories)
-- [Me contacter par email](mailto:mamoudoutogo1234@gmail.com)
-- [Try Hack Me](https://tryhackme.com/p/ScorpionMT)
+```js
+const mamoudou = {
+  role: "CEO @ NextDev • Développeur logiciel & systèmes embarqués",
+  basedIn: "Bamako, Mali 🇲🇱",
+  focus: ["Logiciels de gestion", "Applications mobiles", "Systèmes embarqués"],
+  philosophy: "Offline First — la technologie doit marcher partout",
+  learning: ["Cybersécurité", "Architecture logicielle"],
+  openTo: ["Missions freelance", "Partenariats", "Investisseurs"],
+};
+```
 
 ---
 
+### 🚀 Produits NextDev
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🎓 NextSchool</h4>
+      <sub>Gestion scolaire complète : inscriptions, notes, bulletins, frais scolaires. Pour écoles fondamentales, lycées, écoles de santé et privées.</sub><br><br>
+      <a href="https://github.com/mamoudoutogo1234-coder/NextDEV-App/releases/tag/NextSchool_Publish"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-06B6D4?style=flat-square" alt="Télécharger NextSchool"></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>📱 NextConnect</h4>
+      <sub>L'application compagnon des enseignants : saisie des notes et suivi des classes depuis le téléphone.</sub><br><br>
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+    </td>
+    <td width="33%" valign="top">
+      <h4>🛒 NextShop</h4>
+      <sub>Gestion de boutiques et grandes surfaces : stock, ventes, bénéfices, avec surveillance connectée.</sub><br><br>
+      <a href="https://github.com/mamoudoutogo1234-coder/NextDEV-App/releases#release-NextShop_Publish"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-06B6D4?style=flat-square" alt="Télécharger NextShop"></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🧰 Stack technique
+
 <div align="center">
 
-<a href="mailto:mamoudoutogo1234@gmail.com">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:06B6D4,50:312E81,100:0F172A&section=footer" alt="Footer design">
-</a>
+<img src="https://skillicons.dev/icons?i=laravel,php,flutter,dart,js,html,css,postgres,mysql,git,github,arduino,linux,vscode&perline=7" alt="Stack technique">
 
-### 💡 Une idée ? Construisons-la ensemble.
+</div>
 
-<a href="mailto:mamoudoutogo1234@gmail.com">Me contacter</a> · <a href="https://github.com/mamoudoutogo1234-coder?tab=repositories">Voir mes projets</a>
+| Domaine | Technologies |
+|---|---|
+| 🌐 Web | Laravel, PHP, JavaScript, HTML, CSS |
+| 📱 Mobile | Flutter, Dart |
+| 🗄️ Données | PostgreSQL, MySQL, stockage local Offline First |
+| ⚙️ Embarqué | Arduino, électronique, intégration matérielle |
+| 🔐 Sécurité | TryHackMe, bonnes pratiques applicatives |
 
-<sub>Développeur logiciel · Freelancer · Concepteur de systèmes embarqués</sub>
+---
+
+### 📊 Activité GitHub
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mamoudoutogo1234-coder&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0F172A&title_color=06B6D4&icon_color=06B6D4&locale=fr" alt="Statistiques GitHub">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mamoudoutogo1234-coder&layout=compact&hide_border=true&theme=tokyonight&bg_color=0F172A&title_color=06B6D4&locale=fr" alt="Langages">
+
+<img src="https://streak-stats.demolab.com?user=mamoudoutogo1234-coder&hide_border=true&background=0F172A&ring=06B6D4&fire=06B6D4&currStreakLabel=06B6D4&locale=fr" alt="Série de contributions">
+
+</div>
+
+---
+
+### 🤝 Travaillons ensemble
+
+- 🏫 **Écoles** : digitalisez votre gestion avec NextSchool, démo gratuite 15 jours
+- 🏪 **Commerçants** : maîtrisez votre stock et vos bénéfices avec NextShop
+- 💼 **Entreprises** : logiciel sur mesure, web, mobile ou embarqué
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:06B6D4,50:312E81,100:0F172A&section=footer" alt="Footer" width="100%">
+
+**💡 Une idée ? Construisons-la ensemble.**
+
+<a href="mailto:mamoudoutogo1234@gmail.com">Email</a> · <a href="https://wa.me/22379873431">WhatsApp</a> · <a href="https://github.com/mamoudoutogo1234-coder?tab=repositories">Mes projets</a>
+
+<sub>NextDev — Votre vision, notre technologie.</sub>
 
 </div>
